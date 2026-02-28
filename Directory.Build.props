@@ -10,11 +10,11 @@
 		<Version>2.1.0</Version>
 		<AssemblyVersion>2.1.0.0</AssemblyVersion>
 		<FileVersion>2.1.0.0</FileVersion>
-		<Authors>Armin Reiter; Jon Sagara</Authors>
-		<Copyright>Copyright 2022-2024</Copyright>
-		<RepositoryUrl>https://github.com/jonsagara/Sagara.FeedReader</RepositoryUrl>
+		<Authors>Armin Reiter; Jon Sagara; Kalen Dubrick</Authors>
+		<Copyright>Copyright 2022-2026</Copyright>
+		<RepositoryUrl>https://codeberg.org/kalendubrick/FeedReaderSharp</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
-		<PackageProjectUrl>https://github.com/jonsagara/Sagara.FeedReader</PackageProjectUrl>
+		<PackageProjectUrl>https://codeberg.org/kalendubrick/FeedReaderSharp</PackageProjectUrl>
 
 		<!-- 
 			This is really helpful for larger projects, but I leave it in anyway. Why build if you don't have to? 
