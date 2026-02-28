@@ -9,10 +9,10 @@
 
 		<!-- NuGet -->
 		<PackageId>FeedReaderSharp</PackageId>
-		<Title>Sagara.FeedReader</Title>
-		<Company>Reiter ITS</Company>
-		<Product>Sagara.FeedReader</Product>
-		<Description>RSS and ATOM feed reader/parser. Sagara.FeedReader is a .NET library used for reading and parsing RSS and ATOM feeds. Supports RSS 0.91, 0.92, 1.0, 2.0 and ATOM. Library tested with multiple languages and feeds. Forked from CodeHollow.FeedReader.</Description>
+		<Title>FeedReaderSharp</Title>
+		<Company>Kalen Dubrick</Company>
+		<Product>FeedReaderSharp</Product>
+		<Description>RSS and ATOM feed reader/parser. FeedReaderSharp is a .NET library used for reading and parsing RSS and ATOM feeds. Supports RSS 0.91, 0.92, 1.0, 2.0 and ATOM. Library tested with multiple languages and feeds. Forked from CodeHollow.FeedReader.</Description>
 		<PackageTags>feed rss atom</PackageTags>
 		<!--<PackageIcon>icon.png</PackageIcon>-->
 		<PackageLicenseFile>LICENSE.md</PackageLicenseFile>
@@ -69,8 +69,8 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<InternalsVisibleTo Include="Sagara.FeedReader.Benchmarks" />
-		<InternalsVisibleTo Include="Sagara.FeedReader.Tests.Unit" />
+		<InternalsVisibleTo Include="FeedReaderSharp.Benchmarks" />
+		<InternalsVisibleTo Include="FeedReaderSharp.Tests.Unit" />
 	</ItemGroup>
 
 </Project>
