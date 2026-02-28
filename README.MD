@@ -1,26 +1,26 @@
-# Sagara.FeedReader
+# FeedReaderSharp
 
 [![publish](https://github.com/jonsagara/Sagara.FeedReader/actions/workflows/build-and-publish.yml/badge.svg)](https://github.com/jonsagara/Sagara.FeedReader/actions?query=workflow%3Apublish)
 
-`Sagara.FeedReader` is a .NET library used for reading and parsing RSS and ATOM feeds. Supports **RSS 0.91, 0.92, 1.0, 2.0 and ATOM**.
+`FeedReaderSharp` is a .NET library used for reading and parsing RSS and ATOM feeds. Supports **RSS 0.91, 0.92, 1.0, 2.0 and ATOM**.
 
 ## Requirements
 
-`.NET 8` or `.NET 9`
+`.NET 8`+
 
 ## NuGet Package
 
 [![NuGet](https://img.shields.io/nuget/v/Sagara.FeedReader?label=NuGet)](https://www.nuget.org/packages/Sagara.FeedReader/)
 
 ```
-dotnet add package Sagara.FeedReader
+dotnet add package FeedReaderSharp
 ```
 
-For `Sagara.FeedReader` API docs generated from XML comments, see the [GitHub repo](src/Sagara.FeedReader/docs/index.md).
+For `FeedReaderSharp` API docs generated from XML comments, see the [GitHub repo](src/Sagara.FeedReader/docs/index.md).
 
 ## Getting Started
 
-### Register the `Sagara.FeedReader` services:
+### Register the `FeedReaderSharp` services:
 
 ```csharp
 var builder = new HostApplicationBuilder();
